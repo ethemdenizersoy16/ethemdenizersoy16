@@ -1,6 +1,6 @@
 # Hi there, I'm Ethem Deniz 👋
 
-I am a second-year Computer Engineering student at Middle East Technical University (METU) with a cumulative GPA of 3.97. My technical focus bridges the gap between low-level systems architecture and advanced data-driven applications. I am deeply interested in research-oriented Machine Learning, AI agents, and Data Science, alongside a strong passion for systems programming, terminal manipulation, and Unix-based environments.
+I am a third-year Computer Engineering student at Middle East Technical University (METU) with a cumulative GPA of 3.98. My technical focus bridges the gap between low-level systems architecture and advanced data-driven applications. I am deeply interested in research-oriented Machine Learning, AI agents, and Data Science, alongside a strong passion for systems programming, terminal manipulation, and Unix-based environments.
 
 ##  About Me
 
