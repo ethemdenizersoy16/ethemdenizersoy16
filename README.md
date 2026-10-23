@@ -1,38 +1,27 @@
 # Hi there, I'm Ethem Deniz 👋
 
-I am a third-year Computer Engineering student at Middle East Technical University (METU) with a cumulative GPA of 3.98. My technical focus bridges the gap between low-level systems architecture and advanced data-driven applications. I am deeply interested in research-oriented Machine Learning, AI agents, and Data Science, alongside a strong passion for systems programming, terminal manipulation, and Unix-based environments.
+I am a third-year Computer Engineering student at Middle East Technical University (METU), with a CGPA of 3.98/4.00 (ranked 2nd of 165). I am interested in research built on the design and implementation of systems, especially in networking: finding where an existing approach breaks down, then building and evaluating something better. I also enjoy low-level systems programming in Unix environments, and I have built LLM- and ML-based applications.
 
-##  About Me
+## Research
 
-*  Developing solutions that range from C-based Unix tools to Python machine learning engines.
-*  Participated in the Czech-Bavarian Supercomputing Summer School (2025).
-*  When I'm away from the keyboard, you can usually find me playing the guitar.
+* **[qTCP: Implementation, Benchmarking, and Dynamic Decoding](https://github.com/ethemdenizersoy16/qTCP-project)**, with E. Onur. Submitted to IEEE ICC 2027 (under review).
+  * Built the first known implementation of qTCP, a quantum transport protocol that layers quantum secret sharing over quantum error correction, on the SeQUeNCe quantum network simulator, as an undergraduate research intern at METU's WINS Lab.
+  * Benchmarked it against bare teleportation across ~378,000 random-state trials, showing that the protocol as specified is worse at almost every non-trivial operating point tested.
+  * Designed a dynamic-decoding variant that moves the loss break-even point from 3.2% to over 60%, and delivers 92% of qubits at 10% loss and 80% at 30% loss under near-term hardware fidelity (versus 87% and 68% for bare teleportation).
 
-##  Featured Projects
+## Featured Projects
 
-* **[dumanshell](https://github.com/ethemdenizersoy16/dumanshell)**: A custom Unix shell written in C featuring pipelines, circular history buffers, raw mode terminal control, and support for standard system executables. 
-* **[BudgetHelper](https://github.com/ethemdenizersoy16/BudgetHelper)**: An ML-powered personal finance engine in Python using dual-track linear regression to provide pessimistic, volatility-adjusted budget forecasts.
-* **[FinChat](https://github.com/ethemdenizersoy16/FinChat)**: A mobile-first, AI-powered financial assistant with real-time market charting, built in TypeScript.
+* **[DumanShell](https://github.com/ethemdenizersoy16/dumanshell)**: A Unix shell written in C, with multi-stage pipelines, I/O redirection, fork–exec–wait process management, a raw-mode line editor, and an O(1) circular-buffer command history.
+* **[FinChat](https://github.com/ethemdenizersoy16/FinChat)**: A full-stack AI cryptocurrency assistant (Python/FastAPI backend, React/TypeScript frontend) in which a Claude model calls backend tools and renders market charts in chat. [Live demo](https://fin-chat-ui.vercel.app)
+* **[BudgetHelper](https://github.com/ethemdenizersoy16/BudgetHelper)**: An ML-powered personal finance engine in Python that uses dual-track linear regression to produce pessimistic, volatility-adjusted budget forecasts.
 
-##  Current Goals
-* Tailoring my applications and exploring internship opportunities in Machine Learning, Data Science, and AI.
-* Open to collaborating on open-source systems programming or ML projects.
+## About Me
 
-##  Let's Connect
-* **LinkedIn:** https://www.linkedin.com/in/ethemdenizersoy/
-* **Email:** ethemdenizersoy@gmail.com
+* Attended the Czech-Bavarian Supercomputing Summer School at the Leibniz Supercomputing Centre (2025).
+* Languages: Python, C, C++, C#, JavaScript, TypeScript, SQL, Bash.
+* When I'm away from the keyboard, you can usually find me playing the guitar.
 
-<!--
-**ethemdenizersoy16/ethemdenizersoy16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Let's Connect
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* **LinkedIn:** [linkedin.com/in/ethemdenizersoy](https://www.linkedin.com/in/ethemdenizersoy/)
+* **Email:** [ethemdenizersoy@gmail.com](mailto:ethemdenizersoy@gmail.com)
